@@ -1,0 +1,39 @@
+[
+  {
+    "id": "layer:lora-stm32",
+    "name": "STM32 Lora 开发方向",
+    "description": "STM32 Lora 物联网开发知识，涵盖 GPIO/ADC/OLED/串口等外设驱动、Lora 无线收发、传感器采样公式，以及省赛竞赛真题实战案例。",
+    "nodeIds": [
+      "document:Lora-STM32/01-Lora学习笔记.md",
+      "document:Lora-STM32/02-案例讲解.md",
+      "document:Lora-STM32/03-采样公式.md"
+    ]
+  },
+  {
+    "id": "layer:cc2530-zigbee",
+    "name": "CC2530 Zigbee 开发方向",
+    "description": "CC2530 Zigbee 物联网开发知识，涵盖 GPIO 基础、串口通信、按键检测、BasicRf 点对点通信及远程控制，包含省赛真题解析。",
+    "nodeIds": [
+      "document:CC2530-Zigbee/CC2530开发笔记.md"
+    ]
+  },
+  {
+    "id": "layer:python-nle",
+    "name": "Python 物联网平台方向",
+    "description": "Python 物联网平台开发知识，涵盖 nle_library 网关/RFID/ModbusTCP 控制、TPLINK IPC 摄像头 SDK 集成、新大陆云平台 API 通讯。",
+    "nodeIds": [
+      "document:Python-nle/01-nle_library模块.md",
+      "document:Python-nle/02-TPLINK摄像头.md",
+      "document:Python-nle/03-云平台开发教程.md"
+    ]
+  },
+  {
+    "id": "layer:project-overview",
+    "name": "项目总览与配置",
+    "description": "知识库索引目录和项目工具配置文件，README 提供三大方向的快速导航，.understandignore 定义分析工具的排除规则。",
+    "nodeIds": [
+      "document:README.md",
+      "config:.understand-anything/.understandignore"
+    ]
+  }
+]

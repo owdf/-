@@ -1,0 +1,224 @@
+{
+  "version": "1.0.0",
+  "project": {
+    "name": "新大陆知识",
+    "languages": ["markdown"],
+    "frameworks": [],
+    "description": "物联网竞赛开发知识库，覆盖 STM32 Lora、CC2530 Zigbee、Python 物联网平台三大方向。",
+    "analyzedAt": "2026-06-25T00:00:00Z",
+    "gitCommitHash": "74412ca9b91c8a93d433afc0b7359d9a0212f2f4"
+  },
+  "nodes": [
+    {
+      "id": "document:Lora-STM32/01-Lora学习笔记.md",
+      "type": "document",
+      "name": "01-Lora学习笔记.md",
+      "filePath": "Lora-STM32/01-Lora学习笔记.md",
+      "summary": "STM32 Lora 开发入门学习笔记，系统讲解 LED 控制、按键事件读取、GPIO 端口初始化、光照温湿度传感器数据获取、OLED 屏幕显示、串口通信及 Lora 无线通信等七大核心任务，配有完整 C 代码示例和调试技巧。",
+      "tags": ["documentation", "stm32", "lora", "嵌入式开发", "入门教程"],
+      "complexity": "complex",
+      "languageNotes": "包含大量嵌入式 C 代码示例，涵盖 GPIO、ADC、I2C 总线协议、USART 串口、Lora 射频通信等多种外设接口的使用方法。"
+    },
+    {
+      "id": "document:Lora-STM32/02-案例讲解.md",
+      "type": "document",
+      "name": "02-案例讲解.md",
+      "filePath": "Lora-STM32/02-案例讲解.md",
+      "summary": "基于 2024 年山东省中职组 Lora 开发竞赛题目的实战案例讲解，涵盖 Lora 双机通信协议设计、传感器数据打包与解析、OLED 动图显示（帧切换动画）、按键状态机控制等竞赛核心考点，提供完整的发送端和接收端代码。",
+      "tags": ["documentation", "竞赛案例", "lora通信", "实战代码", "oled显示"],
+      "complexity": "complex",
+      "languageNotes": "重点讲解了自定义通信协议设计（首字节标识符 + float 数据 memcpy 打包）、OLED 图像取模流程（PLCtoLCD2002 列行式取模）以及非阻塞延时等竞赛技巧。"
+    },
+    {
+      "id": "document:Lora-STM32/03-采样公式.md",
+      "type": "document",
+      "name": "03-采样公式.md",
+      "filePath": "Lora-STM32/03-采样公式.md",
+      "summary": "传感器采样公式速查手册，汇总光照传感器、单联/双联继电器、火焰传感器、人体红外传感器、空气质量传感器（PM2.5）及可燃气体传感器的 ADC 读取方式与数值转换公式，附完整 main.c 范例代码。",
+      "tags": ["documentation", "传感器", "adc公式", "速查手册", "嵌入式"],
+      "complexity": "moderate",
+      "languageNotes": "包含多个模拟量传感器的 ADC 值到物理量的换算公式，如光照值 = (5/2.0)*电压*100，PM2.5 使用对数公式 pow(10, ...) 进行转换。"
+    },
+    {
+      "id": "document:Python-nle/01-nle_library模块.md",
+      "type": "document",
+      "name": "01-nle_library模块.md",
+      "filePath": "Python-nle/01-nle_library模块.md",
+      "summary": "nle_library 模块开发综合笔记，涵盖网关数据获取与控制、RFID 读卡、Modbus TCP 电机控制、会员消费系统等完整代码示例，附带竞赛环境 Python 配置教程。",
+      "tags": ["documentation", "iot-library", "code-examples", "pyqt5", "competition-guide"],
+      "complexity": "complex",
+      "languageNotes": "文档内嵌大量 Python 代码示例，使用 nle_library、PyQt5、RFID、ModbusTCP 等库，面向物联网竞赛场景。"
+    },
+    {
+      "id": "document:Python-nle/02-TPLINK摄像头.md",
+      "type": "document",
+      "name": "02-TPLINK摄像头.md",
+      "filePath": "Python-nle/02-TPLINK摄像头.md",
+      "summary": "TPLINK 摄像头 SDK 开发教程，介绍 IPCDevice、IPCDeviceContext、TPPlayer 等核心类的使用方法，包含设备连接、云台控制、实时预览、截图录像的完整代码示例。",
+      "tags": ["documentation", "camera-sdk", "tplink", "video-streaming", "code-examples"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:Python-nle/03-云平台开发教程.md",
+      "type": "document",
+      "name": "03-云平台开发教程.md",
+      "filePath": "Python-nle/03-云平台开发教程.md",
+      "summary": "新大陆云平台开发教程，分两部分讲解：第一部分使用 Python requests 模块直接调用云平台 REST API 进行登录、传感器数据获取和执行器控制；第二部分使用 nle_library 的 NetWorkBusiness 封装方法简化开发流程。",
+      "tags": ["documentation", "cloud-platform", "rest-api", "nle-cloud", "code-examples"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:.understand-anything/.understandignore",
+      "type": "config",
+      "name": ".understandignore",
+      "filePath": ".understand-anything/.understandignore",
+      "summary": "Understand-Anything 工具的忽略配置文件，定义了从分析中排除的文件和目录模式，语法与 .gitignore 一致。当前所有规则均被注释，仅使用内置默认排除项。",
+      "tags": ["configuration", "ignore-rules", "tooling"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:CC2530-Zigbee/CC2530开发笔记.md",
+      "type": "document",
+      "name": "CC2530开发笔记.md",
+      "filePath": "CC2530-Zigbee/CC2530开发笔记.md",
+      "summary": "CC2530 Zigbee 嵌入式开发综合笔记，涵盖 GPIO/继电器控制、串口通信、按键检测（单击/双击/长按）、BasicRf 点对点无线通信、呼吸灯效果，以及山东省 2022 年和广西省 2023 年省赛 CC2530 真题解析。包含十余段完整 C 代码示例和详细硬件接线说明。",
+      "tags": ["documentation", "embedded", "zigbee", "competition", "hardware-control"],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "物联网竞赛开发知识库的主索引文档，提供项目目录结构说明、三大开发方向（STM32 Lora / CC2530 Zigbee / Python 物联网平台）的笔记索引表、快速链接和标签浏览导航。",
+      "tags": ["documentation", "entry-point", "index", "navigation"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:Lora-STM32/01-Lora学习笔记.md",
+      "target": "document:Lora-STM32/02-案例讲解.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:Lora-STM32/01-Lora学习笔记.md",
+      "target": "document:Lora-STM32/03-采样公式.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:Python-nle/01-nle_library模块.md",
+      "target": "document:Python-nle/02-TPLINK摄像头.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:Python-nle/03-云平台开发教程.md",
+      "target": "document:Python-nle/01-nle_library模块.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:CC2530-Zigbee/CC2530开发笔记.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:lora-stm32",
+      "name": "STM32 Lora 开发方向",
+      "description": "STM32 Lora 物联网开发知识，涵盖 GPIO/ADC/OLED/串口等外设驱动、Lora 无线收发、传感器采样公式，以及省赛竞赛真题实战案例。",
+      "nodeIds": [
+        "document:Lora-STM32/01-Lora学习笔记.md",
+        "document:Lora-STM32/02-案例讲解.md",
+        "document:Lora-STM32/03-采样公式.md"
+      ]
+    },
+    {
+      "id": "layer:cc2530-zigbee",
+      "name": "CC2530 Zigbee 开发方向",
+      "description": "CC2530 Zigbee 物联网开发知识，涵盖 GPIO 基础、串口通信、按键检测、BasicRf 点对点通信及远程控制，包含省赛真题解析。",
+      "nodeIds": [
+        "document:CC2530-Zigbee/CC2530开发笔记.md"
+      ]
+    },
+    {
+      "id": "layer:python-nle",
+      "name": "Python 物联网平台方向",
+      "description": "Python 物联网平台开发知识，涵盖 nle_library 网关/RFID/ModbusTCP 控制、TPLINK IPC 摄像头 SDK 集成、新大陆云平台 API 通讯。",
+      "nodeIds": [
+        "document:Python-nle/01-nle_library模块.md",
+        "document:Python-nle/02-TPLINK摄像头.md",
+        "document:Python-nle/03-云平台开发教程.md"
+      ]
+    },
+    {
+      "id": "layer:project-overview",
+      "name": "项目总览与配置",
+      "description": "知识库索引目录和项目工具配置文件，README 提供三大方向的快速导航，.understandignore 定义分析工具的排除规则。",
+      "nodeIds": [
+        "document:README.md",
+        "config:.understand-anything/.understandignore"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "项目总览与知识地图",
+      "description": "README 是整个知识库的入口索引，清晰呈现了三大开发方向的目录结构和快速导航链接。从这里出发，你可以根据竞赛需求选择 STM32 Lora、CC2530 Zigbee 或 Python 物联网平台任一方向深入学习。建议先通读本文件，建立全局认知后再按方向逐个突破。",
+      "nodeIds": ["document:README.md"]
+    },
+    {
+      "order": 2,
+      "title": "STM32 Lora 基础开发流程",
+      "description": "这是 Lora 方向的入门笔记，从最基础的 LED 控制和 GPIO 初始化讲起，逐步覆盖按键检测、ADC 传感器采集、OLED 显示、串口通信，最终到达 Lora 无线收发。整个笔记构建了一条完整的 STM32 外设学习路径，是后续竞赛案例的知识地基。",
+      "nodeIds": ["document:Lora-STM32/01-Lora学习笔记.md"]
+    },
+    {
+      "order": 3,
+      "title": "Lora 竞赛真题实战",
+      "description": "在掌握基础开发流程后，本文件以 2024 年山东和广西省级赛真题为载体，演示如何将基础知识组合成竞赛解决方案。内容涵盖远程控制 LED、多传感器数据收发、OLED 动图实现、按键切换数据类型发送等实战场景，是将理论转化为得分能力的关键一步。",
+      "nodeIds": ["document:Lora-STM32/02-案例讲解.md"]
+    },
+    {
+      "order": 4,
+      "title": "传感器采样公式速查",
+      "description": "竞赛中传感器数据采集是高频考点，本速查表汇总了光照、温湿度、空气质量、可燃气体等传感器的 ADC 转换公式，以及继电器、火焰、人体红外等 GPIO 传感器的操作方式。建议在做题时随时查阅，将公式与案例讲解中的代码对照理解。",
+      "nodeIds": ["document:Lora-STM32/03-采样公式.md"]
+    },
+    {
+      "order": 5,
+      "title": "CC2530 Zigbee 开发全景",
+      "description": "这是知识库的第二个开发方向，聚焦 CC2530 芯片上的 Zigbee 无线通信。笔记从基础 GPIO 和串口通信入手，深入讲解按键检测（单击/双击/长按）、BasicRf 点对点通信协议，最终实现 Zigbee 远程控制 LED 和呼吸灯。文末附有 2022 山东和 2023 广西省赛真题，可与 Lora 方向的案例对照学习。",
+      "nodeIds": ["document:CC2530-Zigbee/CC2530开发笔记.md"]
+    },
+    {
+      "order": 6,
+      "title": "Python nle_library 模块开发",
+      "description": "进入 Python 物联网平台方向，nle_library 是新大陆提供的核心 Python 库，封装了网关数据获取与控制、RFID 超高频读写、ModbusTCP IO 控制、电机速度控制等功能。本笔记以临沂市赛的会员消费系统为实战案例，展示了如何用 Python 快速构建物联网应用。",
+      "nodeIds": ["document:Python-nle/01-nle_library模块.md"]
+    },
+    {
+      "order": 7,
+      "title": "TPLINK 摄像头 SDK 集成",
+      "description": "物联网竞赛中视频监控是常见需求，本笔记介绍如何使用 TPLINK IPC SDK 进行摄像头开发。内容覆盖设备初始化、登录鉴权、能力集获取、实时预览、云台控制、截图录像等功能，并展示了如何将视频流嵌入 Qt 界面，是视觉类赛题的重要技术储备。",
+      "nodeIds": ["document:Python-nle/02-TPLINK摄像头.md"]
+    },
+    {
+      "order": 8,
+      "title": "新大陆云平台 API 对接",
+      "description": "云平台是物联网系统的数据汇聚层，本教程讲解如何使用 Python Requests 模块和 nle_library 的 NetWorkBusiness 封装与新大陆云平台通信。通过云平台 API 可以远程获取传感器数据和控制执行器，是实现物联网远程管理的关键能力，也是 nle_library 模块在云端场景的延伸应用。",
+      "nodeIds": ["document:Python-nle/03-云平台开发教程.md"]
+    }
+  ]
+}

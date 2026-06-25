@@ -1,0 +1,40 @@
+{
+  "nodes": [
+    {
+      "id": "config:.understand-anything/.understandignore",
+      "type": "config",
+      "name": ".understandignore",
+      "filePath": ".understand-anything/.understandignore",
+      "summary": "Understand-Anything 工具的忽略配置文件，定义了从分析中排除的文件和目录模式，语法与 .gitignore 一致。当前所有规则均被注释，仅使用内置默认排除项。",
+      "tags": ["configuration", "ignore-rules", "tooling"],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:CC2530-Zigbee/CC2530开发笔记.md",
+      "type": "document",
+      "name": "CC2530开发笔记.md",
+      "filePath": "CC2530-Zigbee/CC2530开发笔记.md",
+      "summary": "CC2530 Zigbee 嵌入式开发综合笔记，涵盖 GPIO/继电器控制、串口通信、按键检测（单击/双击/长按）、BasicRf 点对点无线通信、呼吸灯效果，以及山东省 2022 年和广西省 2023 年省赛 CC2530 真题解析。包含十余段完整 C 代码示例和详细硬件接线说明。",
+      "tags": ["documentation", "embedded", "zigbee", "competition", "hardware-control"],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "物联网竞赛开发知识库的主索引文档，提供项目目录结构说明、三大开发方向（STM32 Lora / CC2530 Zigbee / Python 物联网平台）的笔记索引表、快速链接和标签浏览导航。",
+      "tags": ["documentation", "entry-point", "index", "navigation"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:README.md",
+      "target": "document:CC2530-Zigbee/CC2530开发笔记.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "louvain",
+  "totalFiles": 9,
+  "totalBatches": 3,
+  "exportsByPath": {
+    ".understand-anything/.understandignore": []
+  },
+  "batches": [
+    {
+      "batchIndex": 1,
+      "files": [
+        {
+          "path": "Lora-STM32/01-Lora学习笔记.md",
+          "language": "markdown",
+          "sizeLines": 432,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "Lora-STM32/02-案例讲解.md",
+          "language": "markdown",
+          "sizeLines": 964,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "Lora-STM32/03-采样公式.md",
+          "language": "markdown",
+          "sizeLines": 251,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        "Lora-STM32/01-Lora学习笔记.md": [],
+        "Lora-STM32/02-案例讲解.md": [],
+        "Lora-STM32/03-采样公式.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 2,
+      "files": [
+        {
+          "path": "Python-nle/01-nle_library模块.md",
+          "language": "markdown",
+          "sizeLines": 578,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "Python-nle/02-TPLINK摄像头.md",
+          "language": "markdown",
+          "sizeLines": 154,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "Python-nle/03-云平台开发教程.md",
+          "language": "markdown",
+          "sizeLines": 124,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        "Python-nle/01-nle_library模块.md": [],
+        "Python-nle/02-TPLINK摄像头.md": [],
+        "Python-nle/03-云平台开发教程.md": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 3,
+      "files": [
+        {
+          "path": ".understand-anything/.understandignore",
+          "language": "unknown",
+          "sizeLines": 40,
+          "fileCategory": "code"
+        },
+        {
+          "path": "CC2530-Zigbee/CC2530开发笔记.md",
+          "language": "markdown",
+          "sizeLines": 873,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "README.md",
+          "language": "markdown",
+          "sizeLines": 69,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        ".understand-anything/.understandignore": [],
+        "CC2530-Zigbee/CC2530开发笔记.md": [],
+        "README.md": []
+      },
+      "neighborMap": {}
+    }
+  ]
+}

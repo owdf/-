@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "document:Lora-STM32/01-Lora学习笔记.md",
+      "type": "document",
+      "name": "01-Lora学习笔记.md",
+      "filePath": "Lora-STM32/01-Lora学习笔记.md",
+      "summary": "STM32 Lora 开发入门学习笔记，系统讲解 LED 控制、按键事件读取、GPIO 端口初始化、光照温湿度传感器数据获取、OLED 屏幕显示、串口通信及 Lora 无线通信等七大核心任务，配有完整 C 代码示例和调试技巧。",
+      "tags": ["documentation", "stm32", "lora", "嵌入式开发", "入门教程"],
+      "complexity": "complex",
+      "languageNotes": "包含大量嵌入式 C 代码示例，涵盖 GPIO、ADC、I2C 总线协议、USART 串口、Lora 射频通信等多种外设接口的使用方法。"
+    },
+    {
+      "id": "document:Lora-STM32/02-案例讲解.md",
+      "type": "document",
+      "name": "02-案例讲解.md",
+      "filePath": "Lora-STM32/02-案例讲解.md",
+      "summary": "基于 2024 年山东省中职组 Lora 开发竞赛题目的实战案例讲解，涵盖 Lora 双机通信协议设计、传感器数据打包与解析、OLED 动图显示（帧切换动画）、按键状态机控制等竞赛核心考点，提供完整的发送端和接收端代码。",
+      "tags": ["documentation", "竞赛案例", "lora通信", "实战代码", "oled显示"],
+      "complexity": "complex",
+      "languageNotes": "重点讲解了自定义通信协议设计（首字节标识符 + float 数据 memcpy 打包）、OLED 图像取模流程（PLCtoLCD2002 列行式取模）以及非阻塞延时等竞赛技巧。"
+    },
+    {
+      "id": "document:Lora-STM32/03-采样公式.md",
+      "type": "document",
+      "name": "03-采样公式.md",
+      "filePath": "Lora-STM32/03-采样公式.md",
+      "summary": "传感器采样公式速查手册，汇总光照传感器、单联/双联继电器、火焰传感器、人体红外传感器、空气质量传感器（PM2.5）及可燃气体传感器的 ADC 读取方式与数值转换公式，附完整 main.c 范例代码。",
+      "tags": ["documentation", "传感器", "adc公式", "速查手册", "嵌入式"],
+      "complexity": "moderate",
+      "languageNotes": "包含多个模拟量传感器的 ADC 值到物理量的换算公式，如光照值 = (5/2.0)*电压*100，PM2.5 使用对数公式 pow(10, ...) 进行转换。"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:Lora-STM32/01-Lora学习笔记.md",
+      "target": "document:Lora-STM32/02-案例讲解.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:Lora-STM32/01-Lora学习笔记.md",
+      "target": "document:Lora-STM32/03-采样公式.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

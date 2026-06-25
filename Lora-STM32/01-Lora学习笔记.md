@@ -13,7 +13,7 @@ category: Lora-STM32
 #include "oled_light.h"//led控制头文件
 #include “board.h”//硬件开发板核心配置文件
 void Init()
-}
+{
 BoardInitMcu(); //初始化微控制核心
 BoardInitPeriph();//初始化外设
 }
@@ -82,7 +82,7 @@ Gpio_t Device;
 int main(void)
 {
   Init();
-  GpioInit(&Device,PB_2)PIN_INPUT,PIN_PUSH_PULL,PIN_PULL_UP,0);
+  GpioInit(&Device,PB_2,PIN_INPUT,PIN_PUSH_PULL,PIN_PULL_UP,0);
 while( 1 )
     {
 				if(GpioRead(&Device)==0)
@@ -96,7 +96,7 @@ while( 1 )
 
 ## 四、光照温湿度数据获取：
 
-温湿度的获取可以直接通过协议进行获取，而光照需要通过ADC（模数转换）获取，即数字信号转换为模拟信号，即可获取光照值
+温湿度的获取可以直接通过协议进行获取，而光照需要通过ADC（模数转换）获取，即模拟信号转换为数字信号，即可获取光照值
 
 ```C
 /*
@@ -157,7 +157,7 @@ void OLED_Display_Off(void);//关闭OLED屏幕显示
 void OLED_Init();//屏幕初始化
 void OLED_Clear_Page();//清空单页（行）文字
 void OLED_Clear();//清空屏幕，屏幕跟没点亮的一样
-void OLED_ShowString(uing8_t x,uint8_t y,uint8_t *p);//显示字符串
+void OLED_ShowString(uint8_t x,uint8_t y,uint8_t *p);//显示字符串
 void OLED_DrawPoint(uint8_t x,uint8_t y,uint8_t t);//屏幕画点
 void OLED_ShowCHinese(uint8_t x,uint8_t y,uint8_t no);//显示汉字
 void OLED_DrawBMP(unsigned x,unsigned y,unsigned char width,unsigned char hight,unsigned char BMP[] );//显示图片
@@ -180,14 +180,14 @@ void OLED_DrawBMP(unsigned x,unsigned y,unsigned char width,unsigned char hight,
 ```C
 #include <string.h>//标准字库
 #include "board.h"//开发板硬件抽象层
-#include "hal_key"//按键初始化，在本例题中没有用到可以省去
-#include "timer_board.h//定时器硬件抽象层
+#include "hal_key.h"//按键初始化，在本例题中没有用到可以省去
+#include "timer_board.h"//定时器硬件抽象层
 #include "timer_handles.h"//定时器中断回调管理
 #include "led_light.h"//LED灯初始化文件
 #include "adc_reader.h"//ADC转换初始化文件
 #include <math.h>//标准数学库
 #include <stdio.h>//标准输出库
-#include "stm32l1xxhal_h"//stm32L1HAl库
+#include "stm32l1xx_hal.h"//stm32L1HAl库
 #include "sht1x.h"//温湿度传感器驱动
 /* 光照、空气质量、可燃气体都是通过模拟量转数字量获取得来的，也就是ADC。温湿度的值是总线协议，因此无需转换*/
 void Init()
@@ -195,7 +195,7 @@ void Init()
   BoardInitMcu();
   BoardInitPeriph();
   keys_init();
-  setTimer2CallBack(Tim2Handler);
+  setTimer2Callback(Tim2Handler);
   Tim2McuInit(1);
 }
 unsigned char bmp[]={0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x80,0x70,
@@ -218,9 +218,9 @@ OLED_Display_On();
 while(1)
 {
 HAL_Delay(1000);//延时一秒
-AdcScanChnnel();//务必把这句扔在死循环函数，否则只读取一次光照
-light=((5.0/2.0)*ADCReadCh0())*100.0;
-call_shtll(&temp,&hum);
+AdcScanChannel();//务必把这句扔在死循环函数，否则只读取一次光照
+light=((5.0/2.0)*AdcReadCh0())*100.0;
+call_sht11(&temp,&hum);
 OLED_Clear();
 OLED_ShowCHinese(0,0,24);
 OLED_SHowCHinese(16,0,23);//一个字大小是16x16，要留出空来
@@ -240,19 +240,18 @@ OLED_DrawBMP(0,4,32,32,bmp);
 关于串口通信定义在usatr1-board文件中已经详细定义，那么常用到的函数有如下几个：
 
 ```C
-void USATR1_Init(uint32_t bound);//初始化串口，bound为波特率
+void USART1_Init(uint32_t bound);//初始化串口，bound为波特率
 void USART1_Sendstr(uint8_t * data,uint16_t length);//发送uint8型数据数组，length为数据长度
-uint16_t USATR1_ReadRxBuffer();//接收来自串口的数据，并存入传入的数组内，返回接受的数据长度
+uint16_t USART1_ReadRxBuffer();//接收来自串口的数据，并存入传入的数组内，返回接受的数据长度
 ```
 
 ```C
 #include "stm32l1xx_hal.h"
 #include "board.h"
 #include "tim-board.h"
-#include "timer-handles.h"
+#include "timer_handles.h"
 #include "adc_reader.h"
 #include <string.h>
-#include "stm32l1xx_hal.h"
 #include  <stdio.h>
 #include "sht1x.h"
 #include "sht3x.h"
@@ -261,7 +260,7 @@ void Init()
   BoardInitMcu();
   BoardInitPeriph();
   Keys_Init();
-  setTimer2CallBack(Timer2Handler);
+  setTimer2Callback(Time2Handler);
   Tim2McuInit(100);
 }
 uint8_t data[20];
@@ -273,10 +272,10 @@ int main()
   USART1_Init(9600);
   while(1){
     HAL_Delay(1000);
-    Adcschannel();
-    light=((5.0/2.0)*ADCReadch0())*100.0;
-    call_shtll(&temp,&hum);
-    memset(data,0,20)
+    AdcScanChannel();
+    light=((5.0/2.0)*AdcReadCh0())*100.0;
+    call_sht11(&temp,&hum);
+    memset(data,0,20);
     sprintf((char *)data,"光照：%d",light);
     USART1_Sendstr(data,20);
     
@@ -305,7 +304,7 @@ int main(void)
     AdcScanChannel();
     light=((5./2.0) *AdcReadCh0())*100.0;
     memset(data,0,20);
-    sprintf((char *)data,"%.2f",light;
+    sprintf((char *)data,"%.2f",light);
     SX1276Send(data,30);
   }
 }
@@ -325,8 +324,8 @@ int main(void){
   
    if(RaedRadioRxBuffer(data)!=0){
    
-     memset(data,0,30)
-     light=data
+     memset(data,0,30);
+     memcpy(&light, data, sizeof(float));
      OLED_ShowCHinese();//忘了字符库哪个是光照了
      OLED_ShowCHinese();//自己去找吧
      OLED_ShowString(0,4,data);
@@ -350,7 +349,7 @@ void breath(){
   if (up==1){
   
     zkb++;
-    if(zkb=1500)
+    if(zkb==1500)
       up=0;
     else  {
       zkb--;

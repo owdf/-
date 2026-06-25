@@ -1,0 +1,13 @@
+{
+  "projectRoot": "D:\\ZSK\\新大陆知识",
+  "batchFiles": [
+    {"path": "Python-nle/01-nle_library模块.md", "language": "markdown", "sizeLines": 578, "fileCategory": "docs"},
+    {"path": "Python-nle/02-TPLINK摄像头.md", "language": "markdown", "sizeLines": 154, "fileCategory": "docs"},
+    {"path": "Python-nle/03-云平台开发教程.md", "language": "markdown", "sizeLines": 124, "fileCategory": "docs"}
+  ],
+  "batchImportData": {
+    "Python-nle/01-nle_library模块.md": [],
+    "Python-nle/02-TPLINK摄像头.md": [],
+    "Python-nle/03-云平台开发教程.md": []
+  }
+}

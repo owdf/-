@@ -1,0 +1,48 @@
+{
+  "nodes": [
+    {
+      "id": "document:Python-nle/01-nle_library模块.md",
+      "type": "document",
+      "name": "01-nle_library模块.md",
+      "filePath": "Python-nle/01-nle_library模块.md",
+      "summary": "nle_library 模块开发综合笔记，涵盖网关数据获取与控制、RFID 读卡、Modbus TCP 电机控制、会员消费系统等完整代码示例，附带竞赛环境 Python 配置教程。",
+      "tags": ["documentation", "iot-library", "code-examples", "pyqt5", "competition-guide"],
+      "complexity": "complex",
+      "languageNotes": "文档内嵌大量 Python 代码示例，使用 nle_library、PyQt5、RFID、ModbusTCP 等库，面向物联网竞赛场景。"
+    },
+    {
+      "id": "document:Python-nle/02-TPLINK摄像头.md",
+      "type": "document",
+      "name": "02-TPLINK摄像头.md",
+      "filePath": "Python-nle/02-TPLINK摄像头.md",
+      "summary": "TPLINK 摄像头 SDK 开发教程，介绍 IPCDevice、IPCDeviceContext、TPPlayer 等核心类的使用方法，包含设备连接、云台控制、实时预览、截图录像的完整代码示例。",
+      "tags": ["documentation", "camera-sdk", "tplink", "video-streaming", "code-examples"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:Python-nle/03-云平台开发教程.md",
+      "type": "document",
+      "name": "03-云平台开发教程.md",
+      "filePath": "Python-nle/03-云平台开发教程.md",
+      "summary": "新大陆云平台开发教程，分两部分讲解：第一部分使用 Python requests 模块直接调用云平台 REST API 进行登录、传感器数据获取和执行器控制；第二部分使用 nle_library 的 NetWorkBusiness 封装方法简化开发流程。",
+      "tags": ["documentation", "cloud-platform", "rest-api", "nle-cloud", "code-examples"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:Python-nle/01-nle_library模块.md",
+      "target": "document:Python-nle/02-TPLINK摄像头.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:Python-nle/03-云平台开发教程.md",
+      "target": "document:Python-nle/01-nle_library模块.md",
+      "type": "related",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

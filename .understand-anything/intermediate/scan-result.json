@@ -1,0 +1,76 @@
+{
+  "name": "新大陆知识",
+  "description": "物联网竞赛开发知识库，覆盖 STM32 Lora、CC2530 Zigbee、Python 物联网平台三大方向。",
+  "languages": ["markdown", "unknown"],
+  "frameworks": [],
+  "files": [
+    {
+      "path": ".understand-anything/.understandignore",
+      "language": "unknown",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "CC2530-Zigbee/CC2530开发笔记.md",
+      "language": "markdown",
+      "sizeLines": 873,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "Lora-STM32/01-Lora学习笔记.md",
+      "language": "markdown",
+      "sizeLines": 432,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "Lora-STM32/02-案例讲解.md",
+      "language": "markdown",
+      "sizeLines": 964,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "Lora-STM32/03-采样公式.md",
+      "language": "markdown",
+      "sizeLines": 251,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "Python-nle/01-nle_library模块.md",
+      "language": "markdown",
+      "sizeLines": 578,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "Python-nle/02-TPLINK摄像头.md",
+      "language": "markdown",
+      "sizeLines": 154,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "Python-nle/03-云平台开发教程.md",
+      "language": "markdown",
+      "sizeLines": 124,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 69,
+      "fileCategory": "docs"
+    }
+  ],
+  "totalFiles": 9,
+  "filteredByIgnore": 0,
+  "estimatedComplexity": "small",
+  "importMap": {
+    ".understand-anything/.understandignore": [],
+    "CC2530-Zigbee/CC2530开发笔记.md": [],
+    "Lora-STM32/01-Lora学习笔记.md": [],
+    "Lora-STM32/02-案例讲解.md": [],
+    "Lora-STM32/03-采样公式.md": [],
+    "Python-nle/01-nle_library模块.md": [],
+    "Python-nle/02-TPLINK摄像头.md": [],
+    "Python-nle/03-云平台开发教程.md": [],
+    "README.md": []
+  }
+}

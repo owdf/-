@@ -1,0 +1,14 @@
+{
+  "projectRoot": "D:\\ZSK\\新大陆知识",
+  "files": [
+    {"path": ".understand-anything/.understandignore", "language": "unknown", "fileCategory": "code"},
+    {"path": "CC2530-Zigbee/CC2530开发笔记.md", "language": "markdown", "fileCategory": "docs"},
+    {"path": "Lora-STM32/01-Lora学习笔记.md", "language": "markdown", "fileCategory": "docs"},
+    {"path": "Lora-STM32/02-案例讲解.md", "language": "markdown", "fileCategory": "docs"},
+    {"path": "Lora-STM32/03-采样公式.md", "language": "markdown", "fileCategory": "docs"},
+    {"path": "Python-nle/01-nle_library模块.md", "language": "markdown", "fileCategory": "docs"},
+    {"path": "Python-nle/02-TPLINK摄像头.md", "language": "markdown", "fileCategory": "docs"},
+    {"path": "Python-nle/03-云平台开发教程.md", "language": "markdown", "fileCategory": "docs"},
+    {"path": "README.md", "language": "markdown", "fileCategory": "docs"}
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "Python-nle/01-nle_library模块.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 578,
+      "nonEmptyLines": 484,
+      "sections": [
+        {
+          "heading": "一、获取\\控制网关\\网关数据(需要在连接方式里启动mqttserver，端口随便填，写到下面代码里)",
+          "level": 2,
+          "line": 8
+        },
+        {
+          "heading": "RFID读取（如果报错信息提示：软件中止连接，把网关里的RFID连接器停止掉）",
+          "level": 2,
+          "line": 56
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "Python-nle/02-TPLINK摄像头.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 154,
+      "nonEmptyLines": 141,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "Python-nle/03-云平台开发教程.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 124,
+      "nonEmptyLines": 109,
+      "sections": [
+        {
+          "heading": "尤其看清题目要求，如何使用pycham与设备进行云平台通讯，近年的题目大多使用云平台通讯，我先讲解如何利用云平台通讯从而建立连接获取传感器数据（第一部分基于python3Request模块）",
+          "level": 3,
+          "line": 8
+        },
+        {
+          "heading": "上文说到，我们已经成功获取token，那么如何获取云平台数据呢？",
+          "level": 3,
+          "line": 33
+        },
+        {
+          "heading": "如何用命令通过云平台打开执行器",
+          "level": 2,
+          "line": 76
+        },
+        {
+          "heading": "第二部分就是使用赛事提供的nle_library库里的NetWorkBusiness.httphelp里的相关方法，方法很简单，我们直接用案例讲解：",
+          "level": 2,
+          "line": 82
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    }
+  ]
+}

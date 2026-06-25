@@ -1,0 +1,97 @@
+{
+  "version": "1.0.0",
+  "gitCommitHash": "74412ca9b91c8a93d433afc0b7359d9a0212f2f4",
+  "generatedAt": "2026-06-25T07:34:03.860Z",
+  "files": {
+    ".understand-anything/.understandignore": {
+      "filePath": ".understand-anything/.understandignore",
+      "contentHash": "77ae1f9b699f1e6a42314190f829f9bb92e5e24e40ff958bafa07a0ca4936b20",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 41,
+      "hasStructuralAnalysis": false
+    },
+    "CC2530-Zigbee/CC2530开发笔记.md": {
+      "filePath": "CC2530-Zigbee/CC2530开发笔记.md",
+      "contentHash": "2da5a93d592619341469c33efaa033ea2dd21d0154fbdb14629f12f54cea714b",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 874,
+      "hasStructuralAnalysis": true
+    },
+    "Lora-STM32/01-Lora学习笔记.md": {
+      "filePath": "Lora-STM32/01-Lora学习笔记.md",
+      "contentHash": "cd8368244a85402c985e02b7f7bc073e66e197ade60aea0a7934857a69ac7e0e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 433,
+      "hasStructuralAnalysis": true
+    },
+    "Lora-STM32/02-案例讲解.md": {
+      "filePath": "Lora-STM32/02-案例讲解.md",
+      "contentHash": "f20e7321e76179e822557e374ee972966fb5270c6440e864870a0c4658d2992a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 965,
+      "hasStructuralAnalysis": true
+    },
+    "Lora-STM32/03-采样公式.md": {
+      "filePath": "Lora-STM32/03-采样公式.md",
+      "contentHash": "f18604bb883aa90a98bc0733cbbfc8c10a20e93f006465e0debf3090c85b8806",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 252,
+      "hasStructuralAnalysis": true
+    },
+    "Python-nle/01-nle_library模块.md": {
+      "filePath": "Python-nle/01-nle_library模块.md",
+      "contentHash": "dbb5993b7a9dd5fdd75c5a9034965843ac2ed0835c3def29583ce8c0478def42",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 579,
+      "hasStructuralAnalysis": true
+    },
+    "Python-nle/02-TPLINK摄像头.md": {
+      "filePath": "Python-nle/02-TPLINK摄像头.md",
+      "contentHash": "c07d4cc4a7035750964edd6fd1748613eb7dd6db90c136f1deec0f1aca0184ce",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 155,
+      "hasStructuralAnalysis": true
+    },
+    "Python-nle/03-云平台开发教程.md": {
+      "filePath": "Python-nle/03-云平台开发教程.md",
+      "contentHash": "2eb2605b7ba076c28f0403e67f8d8bf41b47ae441b404ad0f524ed561c2fea13",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 125,
+      "hasStructuralAnalysis": true
+    },
+    "README.md": {
+      "filePath": "README.md",
+      "contentHash": "de1dce4810fd5e1fde3dcccad513a0bbb017d8733fe8ab68ff9b6a62ae29d337",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 70,
+      "hasStructuralAnalysis": true
+    }
+  }
+}

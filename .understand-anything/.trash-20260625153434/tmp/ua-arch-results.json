@@ -1,0 +1,145 @@
+{
+  "scriptCompleted": true,
+  "directoryGroups": {
+    "Lora-STM32": [
+      "document:Lora-STM32/01-Lora学习笔记.md",
+      "document:Lora-STM32/02-案例讲解.md",
+      "document:Lora-STM32/03-采样公式.md"
+    ],
+    "CC2530-Zigbee": [
+      "document:CC2530-Zigbee/CC2530开发笔记.md"
+    ],
+    "Python-nle": [
+      "document:Python-nle/01-nle_library模块.md",
+      "document:Python-nle/02-TPLINK摄像头.md",
+      "document:Python-nle/03-云平台开发教程.md"
+    ],
+    "__root__": [
+      "document:README.md"
+    ],
+    "__tool_config__": [
+      "config:.understand-anything/.understandignore"
+    ]
+  },
+  "nodeTypeGroups": {
+    "document": [
+      "document:Lora-STM32/01-Lora学习笔记.md",
+      "document:Lora-STM32/02-案例讲解.md",
+      "document:Lora-STM32/03-采样公式.md",
+      "document:CC2530-Zigbee/CC2530开发笔记.md",
+      "document:Python-nle/01-nle_library模块.md",
+      "document:Python-nle/02-TPLINK摄像头.md",
+      "document:Python-nle/03-云平台开发教程.md",
+      "document:README.md"
+    ],
+    "config": [
+      "config:.understand-anything/.understandignore"
+    ]
+  },
+  "crossCategoryEdges": [
+    {
+      "fromType": "document",
+      "toType": "document",
+      "edgeType": "related",
+      "count": 4
+    },
+    {
+      "fromType": "document",
+      "toType": "document",
+      "edgeType": "documents",
+      "count": 1
+    }
+  ],
+  "interGroupImports": [
+    {
+      "from": "__root__",
+      "to": "CC2530-Zigbee",
+      "count": 1
+    }
+  ],
+  "intraGroupDensity": {
+    "Lora-STM32": {
+      "internalEdges": 2,
+      "totalEdges": 2,
+      "density": 1
+    },
+    "CC2530-Zigbee": {
+      "internalEdges": 0,
+      "totalEdges": 1,
+      "density": 0
+    },
+    "Python-nle": {
+      "internalEdges": 2,
+      "totalEdges": 2,
+      "density": 1
+    },
+    "__root__": {
+      "internalEdges": 0,
+      "totalEdges": 1,
+      "density": 0
+    },
+    "__tool_config__": {
+      "internalEdges": 0,
+      "totalEdges": 0,
+      "density": 0
+    }
+  },
+  "patternMatches": {},
+  "deploymentTopology": {
+    "hasDockerfile": false,
+    "hasCompose": false,
+    "hasK8s": false,
+    "hasTerraform": false,
+    "hasCI": false,
+    "infraFiles": []
+  },
+  "dataPipeline": {
+    "schemaFiles": [],
+    "migrationFiles": [],
+    "dataModelFiles": [],
+    "apiHandlerFiles": []
+  },
+  "docCoverage": {
+    "groupsWithDocs": 4,
+    "totalGroups": 4,
+    "coverageRatio": 1,
+    "undocumentedGroups": []
+  },
+  "dependencyDirection": [],
+  "fileStats": {
+    "totalFileNodes": 9,
+    "filesPerGroup": {
+      "Lora-STM32": 3,
+      "CC2530-Zigbee": 1,
+      "Python-nle": 3,
+      "__root__": 1,
+      "__tool_config__": 1
+    },
+    "nodeTypeCounts": {
+      "document": 8,
+      "config": 1
+    }
+  },
+  "fileFanIn": {
+    "document:Lora-STM32/01-Lora学习笔记.md": 0,
+    "document:Lora-STM32/02-案例讲解.md": 0,
+    "document:Lora-STM32/03-采样公式.md": 0,
+    "document:CC2530-Zigbee/CC2530开发笔记.md": 0,
+    "document:Python-nle/01-nle_library模块.md": 0,
+    "document:Python-nle/02-TPLINK摄像头.md": 0,
+    "document:Python-nle/03-云平台开发教程.md": 0,
+    "document:README.md": 0,
+    "config:.understand-anything/.understandignore": 0
+  },
+  "fileFanOut": {
+    "document:Lora-STM32/01-Lora学习笔记.md": 0,
+    "document:Lora-STM32/02-案例讲解.md": 0,
+    "document:Lora-STM32/03-采样公式.md": 0,
+    "document:CC2530-Zigbee/CC2530开发笔记.md": 0,
+    "document:Python-nle/01-nle_library模块.md": 0,
+    "document:Python-nle/02-TPLINK摄像头.md": 0,
+    "document:Python-nle/03-云平台开发教程.md": 0,
+    "document:README.md": 0,
+    "config:.understand-anything/.understandignore": 0
+  }
+}

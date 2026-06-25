@@ -1,0 +1,86 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 3,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "Lora-STM32/01-Lora学习笔记.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 432,
+      "nonEmptyLines": 363,
+      "sections": [
+        {
+          "heading": "一、点亮LED灯泡任务",
+          "level": 2,
+          "line": 8
+        },
+        {
+          "heading": "二、按键事件的读取：",
+          "level": 2,
+          "line": 37
+        },
+        {
+          "heading": "三、对某些端口的初始化",
+          "level": 2,
+          "line": 64
+        },
+        {
+          "heading": "四、光照温湿度数据获取：",
+          "level": 2,
+          "line": 97
+        },
+        {
+          "heading": "任务五、将得到的数据显示在OLED屏幕上",
+          "level": 2,
+          "line": 150
+        },
+        {
+          "heading": "任务六、串口通信",
+          "level": 2,
+          "line": 238
+        },
+        {
+          "heading": "七、Lora通信",
+          "level": 2,
+          "line": 286
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 7
+      }
+    },
+    {
+      "path": "Lora-STM32/02-案例讲解.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 964,
+      "nonEmptyLines": 901,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "Lora-STM32/03-采样公式.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 251,
+      "nonEmptyLines": 223,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    }
+  ]
+}

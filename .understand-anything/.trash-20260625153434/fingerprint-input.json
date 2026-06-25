@@ -1,0 +1,15 @@
+{
+  "projectRoot": "D:\\ZSK\\新大陆知识",
+  "sourceFilePaths": [
+    ".understand-anything/.understandignore",
+    "CC2530-Zigbee/CC2530开发笔记.md",
+    "Lora-STM32/01-Lora学习笔记.md",
+    "Lora-STM32/02-案例讲解.md",
+    "Lora-STM32/03-采样公式.md",
+    "Python-nle/01-nle_library模块.md",
+    "Python-nle/02-TPLINK摄像头.md",
+    "Python-nle/03-云平台开发教程.md",
+    "README.md"
+  ],
+  "gitCommitHash": "74412ca9b91c8a93d433afc0b7359d9a0212f2f4"
+}

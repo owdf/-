@@ -360,7 +360,7 @@ class admin(Ui_mainWindow,QMainWindow):
         self.mod2=ModbusTcpDev()#实例化ModbusTcpDev方法，必须加括号
     def read(self):
       self.readAI(self.aikou)#调用读取方法
-    def readAI_CallBack(data,status):
+    def readAI_CallBack(self,data,status):
       print(status)#打印响应状态，其实没什么用
       val=self.mod2.getTCPIOTAnalogInput(data)#解析数据
       #根据通道计算物理量，通过标准IOT采样公式
@@ -372,7 +372,7 @@ class admin(Ui_mainWindow,QMainWindow):
       #根据通道遍历数据，这个方法绝对不能省略
       if i==0:
           print(f"温度：{4.375 *val /1000  -27.5}")
-      elif  ：
+      elif i==4:
           print(f"湿度：{6.25  * val /1000-27}")
        #↓生成索引 0, 1, 2，用于遍历 code中的每个通道编号
       for i in range(len(code)):#↓第二个参数 code[i]即目标寄存器地址
@@ -527,20 +527,20 @@ class mainwind(Ui_MainWindow,QMainWindow):
                 self.label_6.setText(str(self.banlanceli))
         elif self.label_4.text()=='田牛':
             user2balance=int(self.textEdit.toPlainText())
-            self.banlanceli2=self.banlance1-user2balance
+            self.banlanceli2=self.banlance2-user2balance
             if self.banlanceli2<0:
                 QMessageBox.warning(self,'提示','余额不足，请充值！',QMessageBox.Yes)
             else:
-                self.banlance1=self.banlanceli2
+                self.banlance2=self.banlanceli2
                 self.label_6.setText(str(self.banlanceli2))
         elif self.label_4.text()=='明杰':
             user1balance=int(self.textEdit.toPlainText())
-            self.banlanceli2=self.banlance1-user1balance
-            if self.banlanceli<0:
+            self.banlanceli3=self.banlance3-user1balance
+            if self.banlanceli3<0:
                 QMessageBox.warning(self,'提示','余额不足，请充值！',QMessageBox.Yes)
             else:
-                self.banlance1=self.banlanceli
-                self.label_6.setText(str(self.banlanceli))
+                self.banlance3=self.banlanceli3
+                self.label_6.setText(str(self.banlanceli3))
     def chongzhi(self):#充值函数，少了一个
         if self.label_4.text() == '明杰':
             user1balance = int(self.textEdit.toPlainText())

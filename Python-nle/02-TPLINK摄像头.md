@@ -123,12 +123,12 @@ class log(Ui_MainWindow,QMainWindow):
     def start(self,mod:int):
         fliePath = "TPMakeVideo{}.mp4".format(datetime.now().strftime("%Y%m%d%H%M%S"))
         if mod==0:
-            if TPOpenNative.SDKPlayerStartRecord(self.tplayer,fliePath)>=0:
+            if TPOpenNative.SDKPlayerStartRecord(self.tpPlayer,fliePath)>=0:
                 print(f"开始录制，文件路径：{fliePath}")
             else:
                 print("录制失败")
         else:
-            if TPOpenNative.SDKplayerStopRecord(self.tpplayer)  >= 0:
+            if TPOpenNative.SDKplayerStopRecord(self.tpPlayer)  >= 0:
                 print(f"结束录制，文件路径{fliePath}")
             else:
                 print("录制失败")
