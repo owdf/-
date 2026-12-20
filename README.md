@@ -20,26 +20,26 @@
 
 ### LoRa 接收端怎么区分光照、温度和湿度？
 
-按键决定要发送哪种读数。[发送端](https://github.com/owdf/-/blob/7b24f44c6f5d9184164210d1e2976a07d4ff319b/Lora-STM32/02-案例讲解.md?plain=1#L201-L253)把对应的数据类型写入第一个字节，再用 `memcpy` 写入读数。[接收端](https://github.com/owdf/-/blob/7b24f44c6f5d9184164210d1e2976a07d4ff319b/Lora-STM32/02-案例讲解.md?plain=1#L270-L344)根据 `data[0]` 选择显示内容和单位。
+按键决定要发送哪种读数。[发送端](Lora-STM32/02-案例讲解.md#发送端选择数据类型)把对应的数据类型写入第一个字节，再用 `memcpy` 写入读数。[接收端](Lora-STM32/02-案例讲解.md#接收端识别首字节)根据 `data[0]` 选择显示内容和单位。
 
 > 笔记里的 LoRa 收发示例统一使用 **433 MHz**。`NS_RadioInit` 的第一个参数以 Hz 为单位，发送端和接收端都填 `433000000`。
 
 ### CC2530 如何识别另一块板发来的亮灯指令？
 
-[BasicRF 发送端](https://github.com/owdf/-/blob/7b24f44c6f5d9184164210d1e2976a07d4ff319b/CC2530-Zigbee/CC2530开发笔记.md?plain=1#L478-L553)的 `keyscan()` 在检测到 SW1 按下时发送 `FA 01 FB`。[接收端](https://github.com/owdf/-/blob/7b24f44c6f5d9184164210d1e2976a07d4ff319b/CC2530-Zigbee/CC2530开发笔记.md?plain=1#L555-L614)的 `process()` 先检查包长、包头和包尾，再根据中间的 `01` 点亮 LED。
+[BasicRF 发送端](CC2530-Zigbee/CC2530开发笔记.md#发送端按下-sw1-发送亮灯指令)的 `keyscan()` 在检测到 SW1 按下时发送 `FA 01 FB`。[接收端](CC2530-Zigbee/CC2530开发笔记.md#接收端校验数据并点亮-led)的 `process()` 先检查包长、包头和包尾，再根据中间的 `01` 点亮 LED2。
 
-> 对照两端的 `main()` 时，留意无线初始化。这个例子里，接收端调用了 `ConfigRf_Init()`，发送端定义了该函数却没有调用。
+> 两端的 `main()` 都要调用 `ConfigRf_Init()`。这组实验使用信道 16，另一组[远程控制两盏灯](CC2530-Zigbee/CC2530开发笔记.md#basicrf-远程控制两盏灯)使用信道 17，烧写时要选同一组收发程序。
 
 ### Python 读到 RFID 卡号后，界面怎么显示会员信息？
 
-先看[如何读取并解码卡号](https://github.com/owdf/-/blob/7b24f44c6f5d9184164210d1e2976a07d4ff319b/Python-nle/01-nle_library模块.md?plain=1#L108-L127)，再打开[临沂市赛会员消费案例](https://github.com/owdf/-/blob/7b24f44c6f5d9184164210d1e2976a07d4ff319b/Python-nle/01-nle_library模块.md?plain=1#L464-L567)。在 `getrfid()` 的读卡回调里找到卡号与会员等级的对应关系，再看 `xiaofei()` 如何判断余额是否充足。
+先看[如何读取并解码卡号](Python-nle/01-nle_library模块.md#rfid-读卡简例)，再打开[临沂市赛会员消费案例](Python-nle/01-nle_library模块.md#临沂市赛会员消费案例)。`MEMBERS` 保存卡号与会员等级的对应关系，`getrfid()` 负责更新界面。点击消费后，`xiaofei()` 调用 `update_balance()` 检查余额。
 
 ## 动手前的准备
 
 笔记中的代码片段用于讲解思路。仓库没有附带完整的单片机工程、Python 界面文件或设备 SDK。
 
-- 做**单片机实验**时，先准备配套工程和驱动，核对引脚、传感器型号和通信参数，补齐示例省略的初始化代码。
-- 做 **Python 实验**时，可参考[竞赛环境配置](https://github.com/owdf/-/blob/7b24f44c6f5d9184164210d1e2976a07d4ff319b/Python-nle/01-nle_library模块.md?plain=1#L569-L577)。按示例的导入语句准备 `nle_library`、PyQt5 或摄像头 SDK 等依赖，补齐界面模块，并填写自己的设备地址、端口和标识符。
+- 做 **单片机实验**时，先准备配套工程和驱动，核对引脚、传感器型号和通信参数。按键示例还要确认驱动返回的是锁存事件还是实时电平。
+- 做 **Python 实验**时，可参考[竞赛环境配置](Python-nle/01-nle_library模块.md#竞赛环境配置)。按示例的导入语句准备 `nle_library`、PyQt5 或摄像头 SDK 等依赖，补齐界面模块，并填写自己的设备地址、端口和标识符。
 
 <details>
 <summary>在 Windows 上查看知识图谱（可选）</summary>
